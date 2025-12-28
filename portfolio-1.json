@@ -1,0 +1,279 @@
+{
+  "name": "Bryan Chan",
+  "label": "Programmer",
+  "image_path": "img/bryan.png",
+  "contact": {
+    "email": "bchan0119@gmail.com",
+    "phone": "",
+    "location": "Hong Kong"
+  },
+  "summary": "",
+  "base_url": "127.0.0.1:5500",
+  "social_links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/bryancmc/",
+      "svg_path": "img/linkedin.svg"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/bryancmc",
+      "svg_path": "img/github.svg"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "ASK Idea Hong Kong Limited",
+      "position": "Junior Programmer",
+      "url": "https://www.askideahk.com/",
+      "start_date": "01/10/2022",
+      "end_date": "31/11/2024",
+      "summary": "",
+      "highlights": [
+        "Develop comprehensive Python and Scratch programs tailored for primary and secondary students.",
+        "Employ educational robots and drones as tool to teach AI concepts such as ML, NLP, and CV. ",
+        "Create curriculums that cover use of SoC to modify robot's capabilities and functionalities.",
+        "Design C++ programs and 3D mesh to create 3D printing blueprints for educational robot and its control mechanism.",
+        "Implement coordinated flight patterns designed for drone swarm fly to meet requirements set by school curriculum."
+      ]
+    },
+    {
+      "company": "Growgreen Limited",
+      "position": "Software Engineer Intern",
+      "url": "https://www.grow-green.com/",
+      "start_date": "01/06/2021",
+      "end_date": "01/08/2021",
+      "summary": "",
+      "highlights": [
+        "Perform system analysis, design, development, testing, and documentation for Aspara hydroponic systems and e-commerce platform.",
+        "Support user acceptance testing and system integration by collaborating with team members to ensure seamless functionality of the product application."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "RoboMaster EP and Tello Talent",
+      "summary": "RoboMaster EP (Educational Platform) series is a STEAM education focused robot kit. The series is consist of RoboMaster, which is a robotic vehicle equpied with either a gimbal blaster or mechanical arm, and Tello Talent, which is a educational mini drone. The RoboMaster app integrates the function of Scratch programming to control its functionality and movement. The robots are also implemented based on Python language and can be programmed with Python SDK which provides a set of APIs that includes, motion control, flight control, intelligent recognition, lighting effect configuration, data push, video and audio streaming. AI models can be implemented into the robot and perform AI tasks such as object detection and autonomous navigation. ",
+      "url": "",
+      "highlights": [
+        "Created the main curriculum which introduce programming with RoboMaster and Python programming basics.",
+        "Instructed students on building AI object detection models for varied tasks using Python and deep learning frameworks.",
+        "Developed a program that guide student to create an object detection model with CNN that simulate a self driving vechicle called Smart City.",
+        "Coached students to design drone light shows with Tello Talent for different school opening ceremony performances."
+      ],
+      "videos":[
+        {
+          "vid_path": "vid/smart_city.mp4",
+          "caption":"Smart City - RoboMaster Self Driving Vechicle Project"
+        },
+        {
+          "vid_path": "vid/drone_performance.mp4",
+          "caption": "Example of Tello Talent performance for school opening ceremony"
+        }
+      ],
+      "images": [
+        {
+          "img_path": "img/objectdetection.JPG",
+          "caption": "A CNN model to detect Chinese characters as navigation instructions"
+        }
+      ],
+      "ppts":[
+        {
+           "ppt_path": "https://docs.google.com/presentation/d/e/2PACX-1vTAD-uhshGMMKz1Co5vem9W3UeC43KriXVXkY5_W6sSTEkACLG7kIugwsTF0d6Rgg/pubembed?start=false&loop=false&delayms=3000",
+           "caption": "Example of presentation created to introduce Python basics to students"
+        }
+      ]
+    },
+    {
+      "title": "RoboMaster Youth Championship",
+      "summary": "The RoboMaster Youth Championship (RMYC) is a robotic competition designed for primary and secondary students, where teams design, program, and battle with RoboMaster and Tello Talent in an multiplayer online battle arena (MOBA) esports-style format. Students are required to build and modify robots, customize programmable skills onto the robot, and compete in battle-style matches. Matches involve both pre-programmed autonomous tasks and manual control, where students pilot the robots in real time. The goal is to educate students between the ages of 8 and 17, guiding them from basic robotics and programming to AI and control theory.",
+      "url": "",
+      "highlights": [
+        "Trained students to construct programs tailored for RMYC.",
+        "Supervised students to extend RoboMaster's and Tello Talent's functionality with 3D printing.",
+        "Implemented AI and computer thoery into RMYC format."
+      ],
+        "videos": [
+        {
+          "vid_path": "vid/aimbot.mp4",
+          "caption": "A program that automatically find and shoot the opponent robot"          
+        },
+        {
+          "vid_path": "vid/claw_tello.MP4",
+          "caption": "A 3D printed claw mechanism programmed through Arduino"
+        },
+        {
+          "vid_path": "vid/sorting_algorithm.mp4",
+          "caption": "RoboMaster solving one of the mission in RMYC using sorting algorithm"
+        }
+      ]
+    },
+    {
+      "title": "BattleAce",
+      "summary": "BattleAce is a mini combat robot created to help students in understanding 3D printing, physics principle, and engineering basics. The robot mainly consists of one main controller, one servo, and two wheels. The robot’s design is fully customizable, enabling students to use modeling software and 3D printing to create unique parts and personalized structures. BattleAce supports Python and C++ programming for customizable movement control and controller button mapping.",
+      "url": "",
+      "highlights": [
+        "Guided students in using modeling tools (e.g., TinkerCAD) to design 3D meshes and customize robot parts for 3D printing.",
+        "Taught programming fundamentals in Python and Scratch to enable students to modify robot functionality and controller button mapping.",
+        "Empowered learners to integrate design and coding skills, fostering creativity, problem‑solving, and hands‑on experience in robotics."
+      ],
+      "images": [
+        {
+          "img_path": "img/battle.JPG",
+          "caption": "A BattleAce Module in a 3D printer"
+        },
+        {
+          "img_path": "img/student.jpg",
+          "caption": "Student using TinkerCAD to create their own BattleAce"
+        }
+      ],
+      "videos": [
+        {
+        
+          "vid_path": "vid/testing.mp4",
+          "caption": "Testing a customized BattleAce and its functionality"
+        }
+    
+      ]
+    }
+  ],
+  "volunteer_experience": [
+    {
+      "organization": "Web Programmer",
+      "position": "",
+      "url": "https://lucastam.com/",
+      "start_date": "",
+      "end_date": "",
+      "summary": "lucastam.com",
+      "highlights": [
+        "Troubleshoot and debug issues to ensure optimal performance and user experience.",
+        "Develop and maintain website content using HTML, CSS, and JavaScript.",
+        "Ensure consistency across multiple platforms and devices through responsive elements.",
+        "Collaborate with photographers and artists to display their work in their website."
+      ]
+    },
+    {
+      "organization": "",
+      "position": "Asian Games Demonstration Event 2023",
+      "url": "",
+      "start_date": "",
+      "end_date": "",
+      "summary": "AIES Robot Sports",
+      "highlights": [
+        "Represented Hong Kong in the AIES Robot Sports at Hangzhou Asian Games.",
+        "Completed a 1-week training program focused on controlling battle robots, emphasizing the interaction between servos, microcontrollers, and circuits.",
+        "Gained understanding on robots’ design strategies and programming behind components."
+      ],
+      "images": [
+        {
+          "img_path": "img/s1.jpg",
+          "caption": ""
+        },
+        {
+          "img_path": "img/s2.jpg",
+          "caption": ""
+        },
+        {
+          "img_path": "img/s3.jpg",
+          "caption": ""
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "The Hong Kong Polytechnic University",
+      "location": "Hong Kong",
+      "url": "",
+      "degrees": [
+        "Bachelor of Science with Honours in Computing"
+      ],
+      "honors": [""],
+      "gpa_cumulative": "",
+      "gpa_major": "",
+      "graduation_date": "01/05/2022"
+    },
+    {
+      "institution": "Vicotria Shanghai Academy",
+      "location": "Hong Kong",
+      "url": "",
+      "diplomas": ["International Baccalaureate"],
+      "honors": [""],
+      "gpa_cumulative": "",
+      "gpa_major": "",
+      "graduation_date": "01/06/2018"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Python"
+
+    },
+    {
+      "name": "HTML/CSS"
+
+    },
+    {
+      "name": "C/C++"
+
+    },
+    {
+      "name": "Node.js"
+
+    },
+    {
+      "name": "Scratch"
+
+    }
+
+  ],
+  "tools":[
+    {
+      "name": "Arduino"
+
+    },
+    {
+      "name": "Jupyter"
+
+    },
+    {
+      "name": "TinkerCAD"
+
+    },
+    {
+      "name": "Shopify"
+
+    },
+    {
+      "name": "Cargo"
+
+    }
+  ],
+  
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Native"
+    },
+    {
+      "language": "Cantonese",
+      "fluency": "Native"
+    },
+    {
+      "language": "Mandarin",
+      "fluency": "Fluent"
+    }
+  ],
+  "references": [
+    {
+      "name": "",
+      "relation": "",
+      "reference": ""
+    },
+    {
+      "name": "",
+      "relation": "",
+      "reference": ""
+    }
+  ]
+}

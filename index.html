@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Site Info -->
+    <title>Bryan Chan - Portfolio</title>
+    <meta name="description" content="Bryan Chan - ">
+    <meta name="author" content="Bryan Chan">
+
+    <!-- Open Graph Tags: The title of the page for social media sharing. It can match the title tag or be more descriptive. -->
+    <meta property="og:title" content="Bryan Chan">
+
+    <!-- Open Graph Tags: Typically set to "website" for static sites or "article" for content-heavy pages. -->
+    <meta property="og:type" content="website">
+
+    <!-- Open Graph Tags: The URL of the page, used to ensure link previews resolve to the correct page. -->
+    <meta property="og:url" content="127.0.0.1:5500/index.html">
+
+    <!-- Open Graph Tags: URL of an image that represents the page. Useful for link previews. -->
+    <meta property="og:image" content="127.0.0.1:5500/img/bryan.png">
+
+    <!-- Open Graph Tags: Provides an alternative text for the image to improve accessibility. -->
+    <meta property="og:image:alt" content="Bryan Chan Profile Image">
+
+    <!-- Preconnect for Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Custom Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+          rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/modern_normalize.css" />
+    <link rel="stylesheet" href="css/html5bp.css">
+    <link rel="stylesheet" href="css/main.css">
+
+    <!-- Set a theme color that matches your website's primary color -->
+    <meta name="theme-color" content="#285399">
+
+    <!-- Favicon for all browsers -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+
+    <!-- Apple touch icon for iOS devices -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/icon.png">
+
+    <!-- Web app manifest for Progressive Web Apps -->
+    <link rel="manifest" href="/site.webmanifest">
+
+    <!-- Content Security Policy: Uncomment to enhance security by restricting where content can be loaded from (useful for preventing certain attacks like XSS). Update if adding external sources (e.g., Google Fonts, Bootstrap CDN, analytics, etc). -->
+    <!-- <meta http-equiv="Content-Security-Policy" content=" default-src 'self'; script-src 'self' code.jquery.com; style-src 'self' fonts.googleapis.com; font-src fonts.gstatic.com; img-src 'self' images.examplecdn.com; "> -->
+  </head>
+
+  <body>
+    <header class="page-header">
+      <div class="container">
+        <div class="header-top flex-responsive">
+          
+            <img class="header-image"
+                 width="256"
+                 height="256"
+                 src="img/bryan.png"
+                 alt="Bryan Chan Profile Image" />
+          
+          <div class="header-info">
+            <h1>Bryan Chan</h1>
+            <h2 class="header-label">Programmer</h2>
+            
+              <address>
+                <ul class="inline-list flex-responsive">
+                  
+                    <li>bchan0119@gmail.com</li>
+                  
+                  
+                  <li>Hong Kong</li>
+                </ul>
+              </address>
+            
+            
+              <ul class="inline-list flex-responsive">
+                
+                  <li>
+                    <a href="https://www.linkedin.com/in/bryancmc/"
+                       rel="noopener noreferrer"
+                       aria-label="LinkedIn"
+                       class="link-with-icon"
+                       target="_blank">
+                      <svg aria-hidden="true"
+     xmlns="http://www.w3.org/2000/svg"
+     role="img"
+     width="16"
+     height="16"
+     fill="currentColor"
+     class="bi bi-linkedin"
+     viewBox="0 0 16 16">
+  <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
+</svg>
+
+                      LinkedIn
+                    </a>
+                  </li>
+                
+                  <li>
+                    <a href="https://github.com/bryancmc"
+                       rel="noopener noreferrer"
+                       aria-label="GitHub"
+                       class="link-with-icon"
+                       target="_blank">
+                      <svg aria-hidden="true"
+     xmlns="http://www.w3.org/2000/svg"
+     role="img"
+     width="16"
+     height="16"
+     fill="currentColor"
+     class="bi bi-github"
+     viewBox="0 0 16 16">
+  <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
+</svg>
+
+                      GitHub
+                    </a>
+                  </li>
+                
+              </ul>
+            
+            
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="page-content">
+      <div class="container">
+        <main>
+          
+            <section>
+              <h2 class="section-heading">Work Experience</h2>
+              
+                <section>
+                  <h3>
+                    
+                      Junior Programmer at <a href="https://www.askideahk.com/" target="_blank">ASK Idea Hong Kong Limited</a>
+                    
+                  </h3>
+                  
+                    <p class="section-label">01/10/2022 - 31/11/2024</p>
+                  
+                  
+                  
+                    <ul>
+                      <li>Develop comprehensive Python and Scratch programs tailored for primary and secondary students.</li><li>Employ educational robots and drones as tool to teach AI concepts such as ML, NLP, and CV. </li><li>Create curriculums that cover use of SoC to modify robot&#39;s capabilities and functionalities.</li><li>Design C++ programs and 3D mesh to create 3D printing blueprints for educational robot and its control mechanism.</li><li>Implement coordinated flight patterns designed for drone swarm fly to meet requirements set by school curriculum.</li>
+                    </ul>
+                  
+                </section>
+              
+                <section>
+                  <h3>
+                    
+                      Software Engineer Intern at <a href="https://www.grow-green.com/" target="_blank">Growgreen Limited</a>
+                    
+                  </h3>
+                  
+                    <p class="section-label">01/06/2021 - 01/08/2021</p>
+                  
+                  
+                  
+                    <ul>
+                      <li>Perform system analysis, design, development, testing, and documentation for Aspara hydroponic systems and e-commerce platform.</li><li>Support user acceptance testing and system integration by collaborating with team members to ensure seamless functionality of the product application.</li>
+                    </ul>
+                  
+                </section>
+              
+            </section>
+          
+
+          
+            <section>
+              <h2 class="section-heading">Projects</h2>
+              
+                <section>
+                  <h3>
+                    
+                      RoboMaster EP and Tello Talent
+                    
+                  </h3>
+                  <p>RoboMaster EP (Educational Platform) series is a STEAM education focused robot kit. The series is consist of RoboMaster, which is a robotic vehicle equpied with either a gimbal blaster or mechanical arm, and Tello Talent, which is a educational mini drone. The RoboMaster app integrates the function of Scratch programming to control its functionality and movement. The robots are also implemented based on Python language and can be programmed with Python SDK which provides a set of APIs that includes, motion control, flight control, intelligent recognition, lighting effect configuration, data push, video and audio streaming. AI models can be implemented into the robot and perform AI tasks such as object detection and autonomous navigation. </p>
+                  
+                    <ul>
+                      <li>Created the main curriculum which introduce programming with RoboMaster and Python programming basics.</li><li>Instructed students on building AI object detection models for varied tasks using Python and deep learning frameworks.</li><li>Developed a program that guide student to create an object detection model with CNN that simulate a self driving vechicle called Smart City.</li><li>Coached students to design drone light shows with Tello Talent for different school opening ceremony performances.</li>
+                    </ul>
+                  
+
+                  
+                    <div class="">
+                      
+                          <figure>
+                            <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vTAD-uhshGMMKz1Co5vem9W3UeC43KriXVXkY5_W6sSTEkACLG7kIugwsTF0d6Rgg/pubembed?start=false&amp;loop=false&amp;delayms=3000" 
+                                    style="width: 784px; height: 400px;" 
+                                    allowfullscreen="true" 
+                                    mozallowfullscreen="true" 
+                                    webkitallowfullscreen="true">
+                            </iframe>
+                            <figcaption>Example of presentation created to introduce Python basics to students</figcaption>
+                          </figure>
+                      
+                    </div>
+                  
+
+                  
+                    <div class="gallery main-gallery">
+                      
+                        <figure>
+                          <img 
+                               width="600"
+                               height="338"
+                               src="img/objectdetection.JPG"
+                               alt="A CNN model to detect Chinese characters as navigation instructions">
+                          <figcaption>A CNN model to detect Chinese characters as navigation instructions</figcaption>
+                        </figure>
+                      
+                      
+                          <figure>
+                            <video width="600" height="338" controls muted>
+                              <source src="vid/smart_city.mp4" type="video/mp4">
+                              Your browser does not support the video tag.
+                            </video>
+                            <figcaption>Smart City - RoboMaster Self Driving Vechicle Project</figcaption>
+                          </figure>
+                      
+                          <figure>
+                            <video width="600" height="338" controls muted>
+                              <source src="vid/drone_performance.mp4" type="video/mp4">
+                              Your browser does not support the video tag.
+                            </video>
+                            <figcaption>Example of Tello Talent performance for school opening ceremony</figcaption>
+                          </figure>
+                      
+                    </div>
+                  
+<!--
+                  
+                    <div class="gallery main-gallery">
+                      
+                        <figure>
+                          <img width="600"
+                               height="338"
+                               src="img/objectdetection.JPG"
+                               alt="A CNN model to detect Chinese characters as navigation instructions">
+                          <figcaption>A CNN model to detect Chinese characters as navigation instructions</figcaption>
+                        </figure>
+                      
+                    </div>
+                  
+
+                  
+                    <div class="gallery main-gallery">
+                      
+                          <figure>
+                            <video width="600" height="338" controls>
+                              <source src="vid/smart_city.mp4" type="video/mp4">
+                              Your browser does not support the video tag.
+                            </video>
+                            <figcaption>Smart City - RoboMaster Self Driving Vechicle Project</figcaption>
+                          </figure>
+                      
+                          <figure>
+                            <video width="600" height="338" controls>
+                              <source src="vid/drone_performance.mp4" type="video/mp4">
+                              Your browser does not support the video tag.
+                            </video>
+                            <figcaption>Example of Tello Talent performance for school opening ceremony</figcaption>
+                          </figure>
+                      
+                    </div>
+                  
+-->            
+                </section>
+              
+                <section>
+                  <h3>
+                    
+                      RoboMaster Youth Championship
+                    
+                  </h3>
+                  <p>The RoboMaster Youth Championship (RMYC) is a robotic competition designed for primary and secondary students, where teams design, program, and battle with RoboMaster and Tello Talent in an multiplayer online battle arena (MOBA) esports-style format. Students are required to build and modify robots, customize programmable skills onto the robot, and compete in battle-style matches. Matches involve both pre-programmed autonomous tasks and manual control, where students pilot the robots in real time. The goal is to educate students between the ages of 8 and 17, guiding them from basic robotics and programming to AI and control theory.</p>
+                  
+                    <ul>
+                      <li>Trained students to construct programs tailored for RMYC.</li><li>Supervised students to extend RoboMaster&#39;s and Tello Talent&#39;s functionality with 3D printing.</li><li>Implemented AI and computer thoery into RMYC format.</li>
+                    </ul>
+                  
+
+                  
+
+                  
+                    <div class="gallery main-gallery">
+                      
+                      
+                          <figure>
+                            <video width="600" height="338" controls muted>
+                              <source src="vid/aimbot.mp4" type="video/mp4">
+                              Your browser does not support the video tag.
+                            </video>
+                            <figcaption>A program that automatically find and shoot the opponent robot</figcaption>
+                          </figure>
+                      
+                          <figure>
+                            <video width="600" height="338" controls muted>
+                              <source src="vid/claw_tello.MP4" type="video/mp4">
+                              Your browser does not support the video tag.
+                            </video>
+                            <figcaption>A 3D printed claw mechanism programmed through Arduino</figcaption>
+                          </figure>
+                      
+                          <figure>
+                            <video width="600" height="338" controls muted>
+                              <source src="vid/sorting_algorithm.mp4" type="video/mp4">
+                              Your browser does not support the video tag.
+                            </video>
+                            <figcaption>RoboMaster solving one of the mission in RMYC using sorting algorithm</figcaption>
+                          </figure>
+                      
+                    </div>
+                  
+<!--
+                  
+
+                  
+                    <div class="gallery main-gallery">
+                      
+                          <figure>
+                            <video width="600" height="338" controls>
+                              <source src="vid/aimbot.mp4" type="video/mp4">
+                              Your browser does not support the video tag.
+                            </video>
+                            <figcaption>A program that automatically find and shoot the opponent robot</figcaption>
+                          </figure>
+                      
+                          <figure>
+                            <video width="600" height="338" controls>
+                              <source src="vid/claw_tello.MP4" type="video/mp4">
+                              Your browser does not support the video tag.
+                            </video>
+                            <figcaption>A 3D printed claw mechanism programmed through Arduino</figcaption>
+                          </figure>
+                      
+                          <figure>
+                            <video width="600" height="338" controls>
+                              <source src="vid/sorting_algorithm.mp4" type="video/mp4">
+                              Your browser does not support the video tag.
+                            </video>
+                            <figcaption>RoboMaster solving one of the mission in RMYC using sorting algorithm</figcaption>
+                          </figure>
+                      
+                    </div>
+                  
+-->            
+                </section>
+              
+                <section>
+                  <h3>
+                    
+                      BattleAce
+                    
+                  </h3>
+                  <p>BattleAce is a mini combat robot created to help students in understanding 3D printing, physics principle, and engineering basics. The robot mainly consists of one main controller, one servo, and two wheels. The robot’s design is fully customizable, enabling students to use modeling software and 3D printing to create unique parts and personalized structures. BattleAce supports Python and C++ programming for customizable movement control and controller button mapping.</p>
+                  
+                    <ul>
+                      <li>Guided students in using modeling tools (e.g., TinkerCAD) to design 3D meshes and customize robot parts for 3D printing.</li><li>Taught programming fundamentals in Python and Scratch to enable students to modify robot functionality and controller button mapping.</li><li>Empowered learners to integrate design and coding skills, fostering creativity, problem‑solving, and hands‑on experience in robotics.</li>
+                    </ul>
+                  
+
+                  
+
+                  
+                    <div class="gallery main-gallery">
+                      
+                        <figure>
+                          <img 
+                               width="600"
+                               height="338"
+                               src="img/battle.JPG"
+                               alt="A BattleAce Module in a 3D printer">
+                          <figcaption>A BattleAce Module in a 3D printer</figcaption>
+                        </figure>
+                      
+                        <figure>
+                          <img 
+                               width="600"
+                               height="338"
+                               src="img/student.jpg"
+                               alt="Student using TinkerCAD to create their own BattleAce">
+                          <figcaption>Student using TinkerCAD to create their own BattleAce</figcaption>
+                        </figure>
+                      
+                      
+                          <figure>
+                            <video width="600" height="338" controls muted>
+                              <source src="vid/testing.mp4" type="video/mp4">
+                              Your browser does not support the video tag.
+                            </video>
+                            <figcaption>Testing a customized BattleAce and its functionality</figcaption>
+                          </figure>
+                      
+                    </div>
+                  
+<!--
+                  
+                    <div class="gallery main-gallery">
+                      
+                        <figure>
+                          <img width="600"
+                               height="338"
+                               src="img/battle.JPG"
+                               alt="A BattleAce Module in a 3D printer">
+                          <figcaption>A BattleAce Module in a 3D printer</figcaption>
+                        </figure>
+                      
+                        <figure>
+                          <img width="600"
+                               height="338"
+                               src="img/student.jpg"
+                               alt="Student using TinkerCAD to create their own BattleAce">
+                          <figcaption>Student using TinkerCAD to create their own BattleAce</figcaption>
+                        </figure>
+                      
+                    </div>
+                  
+
+                  
+                    <div class="gallery main-gallery">
+                      
+                          <figure>
+                            <video width="600" height="338" controls>
+                              <source src="vid/testing.mp4" type="video/mp4">
+                              Your browser does not support the video tag.
+                            </video>
+                            <figcaption>Testing a customized BattleAce and its functionality</figcaption>
+                          </figure>
+                      
+                    </div>
+                  
+-->            
+                </section>
+              
+            </section>
+          
+          
+          
+            <section>
+              <h2 class="section-heading">Achievements</h2>
+              
+                <section>
+                  <h3>
+                    
+                       <a href="https://lucastam.com/" target="_blank">Web Programmer</a>
+                    
+                  </h3>
+                  
+                  <p>lucastam.com</p>
+                  
+                    <ul>
+                      <li>Troubleshoot and debug issues to ensure optimal performance and user experience.</li><li>Develop and maintain website content using HTML, CSS, and JavaScript.</li><li>Ensure consistency across multiple platforms and devices through responsive elements.</li><li>Collaborate with photographers and artists to display their work in their website.</li>
+                    </ul>
+                  
+
+                  
+
+                </section>
+              
+                <section>
+                  <h3>
+                    
+                      Asian Games Demonstration Event 2023 
+                    
+                  </h3>
+                  
+                  <p>AIES Robot Sports</p>
+                  
+                    <ul>
+                      <li>Represented Hong Kong in the AIES Robot Sports at Hangzhou Asian Games.</li><li>Completed a 1-week training program focused on controlling battle robots, emphasizing the interaction between servos, microcontrollers, and circuits.</li><li>Gained understanding on robots’ design strategies and programming behind components.</li>
+                    </ul>
+                  
+
+                  
+                    <div class="gallery main-gallery">
+                      
+                        <figure>
+                          <img width="600"
+                               height="338"
+                               src="img/s1.jpg"
+                               alt="">
+                          <figcaption></figcaption>
+                        </figure>
+                      
+                        <figure>
+                          <img width="600"
+                               height="338"
+                               src="img/s2.jpg"
+                               alt="">
+                          <figcaption></figcaption>
+                        </figure>
+                      
+                        <figure>
+                          <img width="600"
+                               height="338"
+                               src="img/s3.jpg"
+                               alt="">
+                          <figcaption></figcaption>
+                        </figure>
+                      
+                    </div>
+                  
+
+                </section>
+              
+            </section>
+          
+          
+          <!--
+          
+            <section>
+              <h2 class="section-heading">References</h2>
+              
+                <section>
+                  
+                  
+                  
+                </section>
+              
+                <section>
+                  
+                  
+                  
+                </section>
+              
+            </section>
+          
+          -->
+        </main>
+
+        <!-- Sidebar Section -->
+        <aside>
+          
+            <section>
+              <h2 class="section-heading">Education</h2>
+              
+                <section>
+                  <h3>
+                    
+                      The Hong Kong Polytechnic University
+                    
+                  </h3>
+                  <p class="section-label">Hong Kong</p>
+                  
+                    <h4>Degree</h4>
+                    <ul>
+                      <li>Bachelor of Science with Honours in Computing</li>
+                    </ul>
+                  
+                  
+                  <!--
+                  
+                    <h4>Honors</h4>
+                    <ul>
+                      <li></li>
+                    </ul>
+                  
+                  -->
+                  
+                    <p>
+                      
+                      
+                      <span class="block">Graduation Date: 01/05/2022</span>
+                    </p>
+                  
+                </section>
+              
+                <section>
+                  <h3>
+                    
+                      Vicotria Shanghai Academy
+                    
+                  </h3>
+                  <p class="section-label">Hong Kong</p>
+                  
+                  
+                    <h4>Diploma</h4>
+                    <ul>
+                      <li>International Baccalaureate</li>
+                    </ul>
+                  
+                  <!--
+                  
+                    <h4>Honors</h4>
+                    <ul>
+                      <li></li>
+                    </ul>
+                  
+                  -->
+                  
+                    <p>
+                      
+                      
+                      <span class="block">Graduation Date: 01/06/2018</span>
+                    </p>
+                  
+                </section>
+              
+            </section>
+          
+
+          
+            <section>
+              <h2 class="section-heading">Programming</h2>
+              <ul class="unstyled-list">
+                
+                  <li>
+                    <h3>Python</h3>
+                    <!--
+                    <div class="skill-bar">
+                      <div class="skill-bar-fill w-"
+                           role="meter"
+                           aria-valuenow=""
+                           aria-valuemin="0"
+                           aria-valuemax="100">
+                        <span class="skill-bar-label"></span>
+                      </div>
+                    </div>
+                    -->
+                  </li>
+                
+                  <li>
+                    <h3>HTML/CSS</h3>
+                    <!--
+                    <div class="skill-bar">
+                      <div class="skill-bar-fill w-"
+                           role="meter"
+                           aria-valuenow=""
+                           aria-valuemin="0"
+                           aria-valuemax="100">
+                        <span class="skill-bar-label"></span>
+                      </div>
+                    </div>
+                    -->
+                  </li>
+                
+                  <li>
+                    <h3>C/C++</h3>
+                    <!--
+                    <div class="skill-bar">
+                      <div class="skill-bar-fill w-"
+                           role="meter"
+                           aria-valuenow=""
+                           aria-valuemin="0"
+                           aria-valuemax="100">
+                        <span class="skill-bar-label"></span>
+                      </div>
+                    </div>
+                    -->
+                  </li>
+                
+                  <li>
+                    <h3>Node.js</h3>
+                    <!--
+                    <div class="skill-bar">
+                      <div class="skill-bar-fill w-"
+                           role="meter"
+                           aria-valuenow=""
+                           aria-valuemin="0"
+                           aria-valuemax="100">
+                        <span class="skill-bar-label"></span>
+                      </div>
+                    </div>
+                    -->
+                  </li>
+                
+                  <li>
+                    <h3>Scratch</h3>
+                    <!--
+                    <div class="skill-bar">
+                      <div class="skill-bar-fill w-"
+                           role="meter"
+                           aria-valuenow=""
+                           aria-valuemin="0"
+                           aria-valuemax="100">
+                        <span class="skill-bar-label"></span>
+                      </div>
+                    </div>
+                    -->
+                  </li>
+                
+              </ul>
+            </section>
+          
+
+          
+            <section>
+              <h2 class="section-heading">Platforms & Tools</h2>
+              <ul class="unstyled-list">
+                
+                  <li>
+                    <h3>Arduino</h3>
+
+                  </li>
+                
+                  <li>
+                    <h3>Jupyter</h3>
+
+                  </li>
+                
+                  <li>
+                    <h3>TinkerCAD</h3>
+
+                  </li>
+                
+                  <li>
+                    <h3>Shopify</h3>
+
+                  </li>
+                
+                  <li>
+                    <h3>Cargo</h3>
+
+                  </li>
+                
+              </ul>
+            </section>
+          
+
+          
+            <section>
+              <h2 class="section-heading">Languages</h2>
+              <ul class="unstyled-list">
+                
+                  <li>
+                    <h3>English</h3>
+                    <p class="section-label">Native</p>
+                  </li>
+                
+                  <li>
+                    <h3>Cantonese</h3>
+                    <p class="section-label">Native</p>
+                  </li>
+                
+                  <li>
+                    <h3>Mandarin</h3>
+                    <p class="section-label">Fluent</p>
+                  </li>
+                
+              </ul>
+            </section>
+          
+
+          
+        </aside>
+      </div>
+    </div>
+
+    <footer class="page-footer">
+      <div class="container">
+        <p>© 2025 Bryan Chan. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
